@@ -52,7 +52,7 @@
   ],
   "dependencies": {
     "@huggingface/transformers": "^3.7.6",
-    "mammoth": "^1.13.0",
+    "mammoth": "^1.13.1",
     "pdfjs-dist": "^3.11.174",
     "turndown": "^7.2.5"
   },
